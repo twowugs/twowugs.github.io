@@ -50,6 +50,10 @@ a {
     background-color: var(--white);
 }
 
+.hide-block {
+    display: hidden !important;
+}
+
 .preview {
     display: flex;
     flex-direction: row;
