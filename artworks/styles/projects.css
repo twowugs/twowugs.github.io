@@ -154,7 +154,7 @@ a {
 }
 
 .hide-block {
-    display: hidden !important;
+    display: none !important;
 }
 
 /*project tag colors*/
