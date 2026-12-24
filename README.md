@@ -1,6 +1,7 @@
 # twowugs.github.io
-# mostly personal projects. 
-# > portfolio @ https://twowugs.net
-# ? you may be wondering: what is a wug?
-# ? learn about wugs here:
-# ? https://linguisticdiscovery.substack.com/p/wug-test
+mostly personal projects. 
+
+portfolio @ [twowugs.net](https://twowugs.net/)
+
+_You may be wondering: "what is a wug?"_ 
+*learn about wugs [here](https://linguisticdiscovery.substack.com/p/wug-test).
