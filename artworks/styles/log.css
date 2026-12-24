@@ -131,6 +131,10 @@ video {
     color: var(--blue);
 }
 
+#new-flex a:visited {
+    color: #551a8b;
+}
+
 #new-flex a:hover {
     color: var(--orange);
 }

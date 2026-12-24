@@ -10,6 +10,10 @@
     z-index: 5;
 }
 
+#page-title {
+  z-index: 4;
+}
+
 .tagnav-bookmarks {
     /* category navigation-- the cutest way :3c */
     display: grid;

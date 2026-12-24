@@ -46,6 +46,10 @@ a {
     color: var(--blue);
 }
 
+#bio-grid a:visited {
+    color: #551a8b;
+}
+
 /*MEDIA QUERIES*/
 /*---------------------------------------------------------*/
 @media (min-width:850px) {

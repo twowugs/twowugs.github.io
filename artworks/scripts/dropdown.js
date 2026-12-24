@@ -28,6 +28,10 @@ document.querySelectorAll('.preview').forEach(preview => {
     const parent = block.parentElement;
   
     parent.addEventListener('click', (event) => {
+      if (event.target.closest('a')) {
+        return;
+      }
+
       const isVisible = !block.classList.contains('hidden');
   
       expandedBlocks.forEach((b, i) => {
