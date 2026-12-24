@@ -50,10 +50,6 @@ a {
     background-color: var(--white);
 }
 
-.hide-block {
-    display: hidden !important;
-}
-
 .preview {
     display: flex;
     flex-direction: row;
@@ -155,6 +151,10 @@ a {
 
 #card-display-flex img {
     padding: 0 1rem 1rem 0;
+}
+
+.hide-block {
+    display: hidden !important;
 }
 
 /*project tag colors*/
