@@ -1,2 +1,6 @@
 # twowugs.github.io
-this is altas' fucking around zone. maybe i'll figure out how to code one day.
+mostly personal projects. 
+> portfolio @ twowugs.net
+? you may be wondering: what is a wug?
+? learn about wugs here:
+? https://linguisticdiscovery.substack.com/p/wug-test
